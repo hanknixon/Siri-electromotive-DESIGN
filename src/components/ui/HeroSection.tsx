@@ -13,7 +13,7 @@ const HeroSection = () => {
           className="w-full h-full object-cover"
         />
         {/* Dark overlay to make text visible */}
-        <div className="absolute inset-0 bg-black/60" />
+        <div className="absolute inset-0 bg-black/90" />
         {/* Green tint overlay for brand consistency */}
         <div className="absolute inset-0 bg-gradient-to-br from-green-900/30 via-transparent to-green-800/20" />
       </div>
@@ -51,26 +51,26 @@ const HeroSection = () => {
       {/* Content Layer */}
       <div className="relative z-10 h-full flex items-center">
         
-        {/* Fast and Secure Text - MOVED UP & BIGGER */}
+        {/* Always on.  Always Optimized. Text - MOVED UP & BIGGER with consistent font */}
         <motion.div 
           initial={{ opacity: 0, x: -50 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.8, delay: 0.3 }}
           className="absolute left-6 md:left-12 top-[12%] md:top-[15%] z-20"
         >
-          <p className="text-white text-base md:text-xl lg:text-2xl font-light tracking-[0.3em] uppercase drop-shadow-lg">
-            Fast and Secure
+          <p className="text-white text-base md:text-xl lg:text-2xl font-black tracking-tight drop-shadow-lg">
+            Always on. Always Optimized. 
           </p>
-          <motion. div 
+          <motion.div 
             initial={{ width: 0 }}
             animate={{ width: "4rem" }}
             transition={{ duration: 0.8, delay: 0.6 }}
             className="mt-3 h-0.5 bg-gradient-to-r from-ev-green to-transparent"
           />
-        </motion. div>
+        </motion.div>
 
         {/* Center Image Area - FOREGROUND ILLUSTRATION with Animation */}
-        <motion. div 
+        <motion.div 
           initial={{ opacity: 0, scale: 0.9 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 1, delay: 0.2 }}
@@ -83,27 +83,27 @@ const HeroSection = () => {
           />
         </motion.div>
 
-        {/* Right Side Description - MOVED DOWN & BIGGER */}
+        {/* Right Side Description - MOVED DOWN & BIGGER with consistent font */}
         <motion.div 
           initial={{ opacity: 0, x: 50 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.8, delay: 0.4 }}
           className="absolute right-6 md:right-12 bottom-[5%] md:bottom-[8%] z-20 max-w-[320px] md:max-w-[450px] text-right"
         >
-          {/* Text without background box */}
-          <p className="text-white text-base md:text-lg lg:text-xl leading-relaxed font-light drop-shadow-2xl mb-6">
+          {/* Text without background box - consistent font */}
+          <p className="text-white text-base md:text-lg lg:text-xl leading-relaxed font-bold drop-shadow-2xl mb-6">
             Be part of the transformation electric vehicles 
             via partnership for the provision of Filling 
             Stations Public Electric Vehicles
           </p>
           
-          {/* Learn More Button - Keep the box style */}
+          {/* Learn More Button - Keep the box style with consistent font */}
           <motion.div 
             className="flex justify-end"
             whileHover={{ scale: 1.05 }}
             transition={{ duration: 0.2 }}
           >
-            <button className="group relative px-8 py-4 bg-transparent backdrop-blur-sm border-2 border-ev-green text-ev-green font-semibold text-sm md:text-base uppercase tracking-wider rounded-lg hover:bg-ev-green hover:text-black transition-all duration-300 overflow-hidden shadow-lg shadow-ev-green/20">
+            <button className="group relative px-8 py-4 bg-transparent backdrop-blur-sm border-2 border-ev-green text-ev-green font-bold text-sm md:text-base uppercase tracking-wider rounded-lg hover:bg-ev-green hover:text-black transition-all duration-300 overflow-hidden shadow-lg shadow-ev-green/20">
               {/* Animated background on hover */}
               <span className="absolute inset-0 bg-ev-green transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left" />
               <span className="relative z-10 flex items-center gap-2">

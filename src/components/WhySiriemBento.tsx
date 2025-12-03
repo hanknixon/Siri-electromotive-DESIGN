@@ -60,7 +60,7 @@ const MainFeatureCard = () => (
   <Card className="relative h-full w-full overflow-hidden border-none shadow-xl bg-neutral-900 group">
     <div className="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent z-10" />
     <img 
-      src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?q=80&w=1200&auto=format&fit=crop" 
+      src="/images/bentogridimg.png" 
       alt="EV Charging Dashboard"
       className="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-700"
     />

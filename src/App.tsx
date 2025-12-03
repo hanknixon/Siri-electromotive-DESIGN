@@ -8,13 +8,11 @@ import NotFound from "./pages/NotFound";
 
 // Our Approach & Offerings
 import OurApproach from "./pages/our-approach";
-import OurOfferings from "./pages/our-offerings";
+
 
 // Product Pages
-import ACChargers from "./pages/page/ac-chargers";
-import DCChargers from "./pages/page/dc-chargers";
-import ChargingManagementSystem from "./pages/page/charging-management-system";
-import OnboardChargers from "./pages/page/onboard-chargers";
+import OurOfferings from "./pages/our-offerings";
+import Products from "./pages/page/Products";
 
 // Service Pages
 import ChargerServices from "./pages/page/charger-services";
@@ -39,9 +37,10 @@ import TechSpeak from "./pages/innovation/tech-speak";
 import UpcomingReleases from "./pages/innovation/upcoming-releases";
 
 // Company Pages
-import AboutUs from "./pages/page/about-us";
+import AboutUs from "./pages/company/AboutUs";
 import Team from "./pages/page/team";
-import ContactUs from "./pages/page/contact-us";
+import ContactUs from "./pages/company/ContactUs";
+import Careers from "./pages/page/Careers";
 
 const queryClient = new QueryClient();
 
@@ -60,10 +59,7 @@ const App = () => (
           <Route path="/our-offerings" element={<OurOfferings />} />
           
           {/* Product Pages */}
-          <Route path="/page/ac-chargers" element={<ACChargers />} />
-          <Route path="/page/dc-chargers" element={<DCChargers />} />
-          <Route path="/page/charging-management-system" element={<ChargingManagementSystem />} />
-          <Route path="/page/onboard-chargers" element={<OnboardChargers />} />
+          <Route path="/page/products" element={<Products />} />
           
           {/* Service Pages */}
           <Route path="/page/charger-services" element={<ChargerServices />} />
@@ -88,9 +84,9 @@ const App = () => (
           <Route path="/innovation/upcoming-releases" element={<UpcomingReleases />} />
           
           {/* Company */}
-          <Route path="/page/about-us" element={<AboutUs />} />
-          <Route path="/page/team" element={<Team />} />
-          <Route path="/page/contact-us" element={<ContactUs />} />
+          <Route path="/company/about-us" element={<AboutUs />} />
+          <Route path="/page/careers" element={<Careers />} />
+          <Route path="/company/ContactUs" element={<ContactUs />} />
           
           {/* 404 - Keep this last */}
           <Route path="*" element={<NotFound />} />

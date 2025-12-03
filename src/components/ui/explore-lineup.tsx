@@ -6,14 +6,14 @@ import { ArrowUpRight } from "lucide-react";
 const productLineup = [
   {
     title: "AC Charging Solutions",
-    description: "Smart AC charging for homes, apartments & workplaces. Power range 3.7kW–22kW.",
-    imageUrl: "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=800&q=80", 
+    description: "Smart AC charging for homes, apartments & workplaces.  Power range 3. 7kW–22kW.",
+    imageUrl: "https://images.unsplash. com/photo-1593941707882-a5bba14938c7?w=800&q=80", 
     link: "/page/ac-chargers",
   },
   {
     title: "DC Fast Charging",
     description: "High-power CCS fast chargers for fleets & public stations. Modular 50kW-350kW platforms.",
-    imageUrl: "https://images.unsplash.com/photo-1646736283893-6a3c6356770e?w=800&q=80",
+    imageUrl: "https://images. unsplash.com/photo-1646736283893-6a3c6356770e?w=800&q=80",
     link: "/page/dc-chargers",
   },
   {
@@ -55,13 +55,14 @@ export const ExploreLineup = () => {
 
   return (
     <div ref={targetRef} className="relative h-[400vh] bg-white">
+
       <div className="sticky top-0 h-screen overflow-hidden flex flex-col justify-center">
         
         {/* Layer 1: The Green Wipe Background */}
         <div className="absolute inset-0 flex justify-end z-0">
           <motion.div 
             style={{ width: wipeWidth }}
-            className="h-full bg-[#00FF66]" 
+            className="h-full bg-[#022c22]" 
           />
         </div>
 
@@ -89,7 +90,7 @@ export const ExploreLineup = () => {
                   Explore Our Line-Up
                 </h2>
                 <p className="text-lg md:text-xl text-neutral-600 max-w-3xl mx-auto leading-relaxed">
-                  Complete charging solutions backed by intelligent software.
+                  Complete charging solutions backed by intelligent software. 
                 </p>
               </motion.div>
 
@@ -112,11 +113,11 @@ export const ExploreLineup = () => {
                         className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                         onError={(e) => {
                           const target = e.target as HTMLImageElement;
-                          target.src = "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=800&q=80";
+                          target.src = "https://images.unsplash.com/photo-1593941707882-a5bba14938c7? w=800&q=80";
                         }}
                       />
                       <div className="absolute inset-0 bg-black/5 group-hover:bg-transparent transition-colors duration-300" />
-                      
+
                       <div className="absolute top-4 right-4 bg-white/90 backdrop-blur-md p-3 rounded-full shadow-sm group-hover:scale-110 transition-transform duration-300">
                         <ArrowUpRight className="w-5 h-5 text-black" />
                       </div>
@@ -136,8 +137,8 @@ export const ExploreLineup = () => {
                         <span className="transition-transform group-hover:translate-x-1">→</span>
                       </div>
                     </div>
-                    
-                    <div className="absolute bottom-0 left-0 right-0 h-1.5 bg-[#00FF66] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left" />
+
+                    <div className="absolute bottom-0 left-0 right-0 h-1. 5 bg-[#00FF66] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left" />
                   </a>
                 ))}
               </motion.div>

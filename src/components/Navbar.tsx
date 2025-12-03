@@ -38,30 +38,23 @@ const offeringsData = [
     title: "Products",
     description: "Hardware & Software",
     icon: <IconChargingPile className="w-6 h-6 text-[#00FF66]" />,
-    links: [
-      { name: "AC Chargers", link: "/page/ac-chargers" },
-      { name: "DC Chargers", link: "/page/dc-chargers" },
-      { name: "CMS Platform", link: "/page/charging-management-system" },
-      { name: "Onboard Chargers", link: "/page/onboard-chargers" },
-    ]
+    image: "/images/offerings-products.png",
+    isCard: true,
   },
   {
     title: "Services",
     description: "Operational Excellence",
     icon: <IconHeadset className="w-6 h-6 text-[#00FF66]" />,
-    links: [
-      { name: "Charger Services", link: "/page/charger-services" },
-      { name: "CMS Management", link: "/page/cms-services" },
-      { name: "Consulting", link: "/page/consulting" },
-    ]
+    image: "/images/offerings-services.png",
+    isCard: true,
   },
   {
-    title: "Our Solutions",
-    description: "End-to-End Packages",
+    title: "Explore Solutions",
+    description: "Pre-configured stacks",
     icon: <IconPackage className="w-6 h-6 text-[#00FF66]" />,
-    link: "/page/solutions", 
-    isSpecial: true
-  }
+    image: "/images/offerings-solutions.png",
+    isCard: true,
+  },
 ];
 
 const verticalsData = [
@@ -94,10 +87,9 @@ const verticalsData = [
 ];
 
 const companyData = [
-  { name: "About Us", link: "/page/about-us", icon: <IconBulb className="w-5 h-5" />, desc: "Our mission & vision" },
-  { name: "Team", link: "/page/team", icon: <IconUsers className="w-5 h-5" />, desc: "Meet the experts" },
-  { name: "Careers", link: "/page/careers", icon: <IconBriefcase className="w-5 h-5" />, desc: "Join SIRIEM" },
-  { name: "Contact", link: "/page/contact-us", icon: <IconMail className="w-5 h-5" />, desc: "Get in touch" },
+  { name: "About Us & Team", link: "/company/about-us", icon: <IconUsers className="w-6 h-6" /> },
+  { name: "Careers", link: "/page/careers", icon: <IconBriefcase className="w-6 h-6" /> },
+  { name: "Contact", link: "/company/ContactUs", icon: <IconMail className="w-6 h-6" /> },
 ];
 
 const Navbar = () => {
@@ -146,72 +138,61 @@ const Navbar = () => {
           
           {/* OUR OFFERINGS */}
           <NavDropdown 
-            name="Our Offerings" 
-            id="offerings" 
-            activeTab={activeTab} 
-            setActiveTab={setActiveTab}
-          >
-            <div className="grid grid-cols-3 gap-6 p-6 w-[800px]">
-              {/* Product Column */}
-              <div className="space-y-4">
-                <div className="flex items-center gap-3 mb-2">
-                  <div className="p-2 bg-[#00FF66]/10 rounded-lg">{offeringsData[0].icon}</div>
-                  <div>
-                    <h4 className="font-bold text-black">{offeringsData[0].title}</h4>
-                    <p className="text-xs text-neutral-500">{offeringsData[0].description}</p>
-                  </div>
-                </div>
-                <div className="space-y-1">
-                  {offeringsData[0].links.map((item, idx) => (
-                    <a 
-                      key={idx} 
-                      href={item.link} 
-                      className="block px-3 py-2 text-sm text-neutral-600 rounded-md transition-colors hover:bg-[#00FF66] hover:text-white"
-                    >
-                      {item.name}
-                    </a>
-                  ))}
-                </div>
-              </div>
+  name="Our Offerings" 
+  id="offerings" 
+  activeTab={activeTab} 
+  setActiveTab={setActiveTab}
+>
+  <div className="grid grid-cols-3 gap-6 p-8 w-[900px]">
+    {/* Products Card */}
+    <a 
+      href="/page/products"
+      className="group flex flex-col gap-4 p-6 rounded-2xl bg-white hover:bg-[#00FF66]/5 border-2 border-neutral-100 hover:border-[#00FF66] transition-all duration-300 no-underline"
+    >
+      <div className="w-14 h-14 rounded-xl bg-[#00FF66]/10 flex items-center justify-center group-hover:bg-[#00FF66] transition-colors duration-300">
+        <IconChargingPile className="w-7 h-7 text-[#00FF66] group-hover:text-black transition-colors duration-300" strokeWidth={2} />
+      </div>
+      <div>
+        <h4 className="font-black text-black text-lg mb-2 group-hover:text-[#00FF66] transition-colors">Products</h4>
+        <p className="text-sm text-neutral-600 leading-relaxed">
+          AC/DC chargers and onboard charging solutions.   From 3. 3kW to 360kW.
+        </p>
+      </div>
+    </a>
 
-              {/* Services Column */}
-              <div className="space-y-4 border-l border-neutral-100 pl-6">
-                <div className="flex items-center gap-3 mb-2">
-                  <div className="p-2 bg-[#00FF66]/10 rounded-lg">{offeringsData[1].icon}</div>
-                  <div>
-                    <h4 className="font-bold text-black">{offeringsData[1].title}</h4>
-                    <p className="text-xs text-neutral-500">{offeringsData[1].description}</p>
-                  </div>
-                </div>
-                <div className="space-y-1">
-                  {offeringsData[1].links.map((item, idx) => (
-                    <a 
-                      key={idx} 
-                      href={item.link} 
-                      className="block px-3 py-2 text-sm text-neutral-600 rounded-md transition-colors hover:bg-[#00FF66] hover:text-white"
-                    >
-                      {item.name}
-                    </a>
-                  ))}
-                </div>
-              </div>
+    {/* Services Card */}
+    <a 
+      href="/page/products"
+      className="group flex flex-col gap-4 p-6 rounded-2xl bg-white hover:bg-[#00FF66]/5 border-2 border-neutral-100 hover:border-[#00FF66] transition-all duration-300 no-underline"
+    >
+      <div className="w-14 h-14 rounded-xl bg-[#00FF66]/10 flex items-center justify-center group-hover:bg-[#00FF66] transition-colors duration-300">
+        <IconHeadset className="w-7 h-7 text-[#00FF66] group-hover:text-black transition-colors duration-300" strokeWidth={2} />
+      </div>
+      <div>
+        <h4 className="font-black text-black text-lg mb-2 group-hover:text-[#00FF66] transition-colors">Services</h4>
+        <p className="text-sm text-neutral-600 leading-relaxed">
+          Installation, maintenance, and 24/7 operational support for your charging infrastructure.
+        </p>
+      </div>
+    </a>
 
-              {/* Solutions Column */}
-              <a href={offeringsData[2].link} className="group relative flex flex-col justify-end p-6 rounded-2xl bg-neutral-900 overflow-hidden text-white no-underline">
-                <div className="absolute inset-0 bg-[#00FF66] opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-                <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=400&q=80')] bg-cover bg-center opacity-40 group-hover:opacity-20 transition-opacity" />
-                <div className="relative z-10">
-                  <div className="mb-2 p-2 bg-white/10 w-fit rounded-lg backdrop-blur-sm group-hover:bg-black/10 group-hover:text-black transition-colors">
-                    <IconPackage className="w-6 h-6" />
-                  </div>
-                  <h4 className="font-bold text-lg group-hover:text-black transition-colors">Explore Solutions</h4>
-                  <p className="text-xs text-neutral-300 group-hover:text-black/70 transition-colors mt-1">
-                    Pre-configured stacks for Fleets, CPOs and Residential.
-                  </p>
-                </div>
-              </a>
-            </div>
-          </NavDropdown>
+    {/* Explore Solutions Card */}
+    <a 
+      href="/page/products"
+      className="group flex flex-col gap-4 p-6 rounded-2xl bg-white hover:bg-[#00FF66]/5 border-2 border-neutral-100 hover:border-[#00FF66] transition-all duration-300 no-underline"
+    >
+      <div className="w-14 h-14 rounded-xl bg-[#00FF66]/10 flex items-center justify-center group-hover:bg-[#00FF66] transition-colors duration-300">
+        <IconPackage className="w-7 h-7 text-[#00FF66] group-hover:text-black transition-colors duration-300" strokeWidth={2} />
+      </div>
+      <div>
+        <h4 className="font-black text-black text-lg mb-2 group-hover:text-[#00FF66] transition-colors">Explore Solutions</h4>
+        <p className="text-sm text-neutral-600 leading-relaxed">
+          Pre-configured stacks for fleets, CPOs, residential, and workplace charging.
+        </p>
+      </div>
+    </a>
+  </div>
+</NavDropdown>
 
           {/* VERTICALS */}
           <NavDropdown 
@@ -249,34 +230,33 @@ const Navbar = () => {
 
           {/* COMPANY */}
           <NavDropdown 
-            name="Company" 
-            id="company" 
-            activeTab={activeTab} 
-            setActiveTab={setActiveTab}
-          >
-            <div className="grid grid-cols-2 gap-4 p-4 w-[500px]">
-              {companyData.map((item, idx) => (
-                <a 
-                  key={idx} 
-                  href={item.link}
-                  className="flex items-center gap-4 p-4 rounded-xl transition-all group border border-transparent hover:bg-[#00FF66]"
-                >
-                  <div className="p-3 bg-neutral-100 rounded-lg text-neutral-600 group-hover:bg-white group-hover:text-[#00FF66] transition-colors">
-                    {item.icon}
-                  </div>
-                  <div>
-                    <h4 className="font-bold text-sm text-neutral-800 group-hover:text-white transition-colors">{item.name}</h4>
-                    <p className="text-xs text-neutral-500 mt-0.5 group-hover:text-white/90 transition-colors">{item.desc}</p>
-                  </div>
-                </a>
-              ))}
-            </div>
-          </NavDropdown>
+  name="Company" 
+  id="company" 
+  activeTab={activeTab} 
+  setActiveTab={setActiveTab}
+>
+  <div className="grid grid-cols-2 gap-4 p-4 w-[500px]">
+    {companyData.map((item, idx) => (
+      <a 
+        key={idx} 
+        href={item.link}
+        className="flex items-center gap-4 p-4 rounded-xl transition-all group border border-transparent hover:bg-[#00FF66]"
+      >
+        <div className="p-3 bg-neutral-100 rounded-lg text-neutral-600 group-hover:bg-white group-hover:text-[#00FF66] transition-colors">
+          {item.icon}
+        </div>
+        <div>
+          <h4 className="font-bold text-sm text-neutral-800 group-hover:text-white transition-colors">{item.name}</h4>
+        </div>
+      </a>
+    ))}
+  </div>
+</NavDropdown>
         </div>
 
         {/* CTA Button */}
         <a
-          href="/page/contact-us"
+          href="/company/ContactUs"
           className="group relative px-6 py-2.5 bg-[#00FF66] text-black text-sm font-bold rounded-full overflow-hidden transition-all duration-300 hover:shadow-lg hover:ring-2 hover:ring-black hover:ring-offset-2 border-2 border-transparent hover:border-black"
         >
           <span className="relative z-10 group-hover:text-white transition-colors duration-300">
@@ -374,7 +354,7 @@ const Navbar = () => {
                 </div>
 
                 <a 
-                  href="/page/contact-us"
+                  href="/company/contact-us"
                   className="mt-4 w-full py-4 bg-black text-white text-center font-bold rounded-xl"
                 >
                   Talk to Our Expert

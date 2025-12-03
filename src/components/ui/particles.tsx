@@ -107,7 +107,7 @@ const Particles: React.FC<ParticlesProps> = ({
   const onMouseMove = () => {
     if (canvasRef.current) {
       const rect = canvasRef.current.getBoundingClientRect()
-      const { w, h } = canvasSize. current
+      const { w, h } = canvasSize.current
       const x = mousePosition.x - rect.left - w / 2
       const y = mousePosition.y - rect. top - h / 2
       const inside = x < w / 2 && x > -w / 2 && y < h / 2 && y > -h / 2
@@ -138,7 +138,7 @@ const Particles: React.FC<ParticlesProps> = ({
       canvasSize.current.h = canvasContainerRef.current.offsetHeight
       canvasRef.current.width = canvasSize.current.w * dpr
       canvasRef. current.height = canvasSize. current.h * dpr
-      canvasRef.current.style. width = `${canvasSize.current.w}px`
+      canvasRef.current.style.width = `${canvasSize.current.w}px`
       canvasRef.current.style.height = `${canvasSize.current.h}px`
       context.current.scale(dpr, dpr)
     }
@@ -193,7 +193,7 @@ const Particles: React.FC<ParticlesProps> = ({
         0,
         0,
         canvasSize.current.w,
-        canvasSize.current.h,
+        canvasSize.current. h,
       )
     }
   }
@@ -216,7 +216,7 @@ const Particles: React.FC<ParticlesProps> = ({
   ): number => {
     const remapped =
       ((value - start1) * (end2 - start2)) / (end1 - start1) + start2
-    return remapped > 0 ? remapped : 0
+    return remapped > 0 ?  remapped : 0
   }
 
   const animate = () => {
@@ -243,7 +243,7 @@ const Particles: React.FC<ParticlesProps> = ({
       circle.x += circle.dx + vx
       circle.y += circle.dy + vy
       circle.translateX +=
-        (mouse. current.x / (staticity / circle.magnetism) - circle.translateX) /
+        (mouse.current.x / (staticity / circle.magnetism) - circle.translateX) /
         ease
       circle.translateY +=
         (mouse.current.y / (staticity / circle.magnetism) - circle.translateY) /
@@ -262,7 +262,7 @@ const Particles: React.FC<ParticlesProps> = ({
         drawCircle(newCircle)
       }
     })
-    window. requestAnimationFrame(animate)
+    window.requestAnimationFrame(animate)
   }
 
   return (
