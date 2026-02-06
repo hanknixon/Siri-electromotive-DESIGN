@@ -35,12 +35,14 @@ const HeroSection = () => {
           transition={{ duration: 1.2, ease: "easeOut" }}
           className="text-[35vw] md:text-[24vw] lg:text-[40vw] xl:text-[24vw] font-black tracking-wider leading-none whitespace-nowrap px-4"
           style={{
-            background: "linear-gradient(180deg, rgba(255,255,255,0.5) 0%, rgba(255,255,255,0.3) 50%, rgba(0,255,102,0.4) 100%)",
+            // Primary white fill with a subtle green tint toward the edges
+            background: "linear-gradient(180deg, rgba(255,255,255,1) 0%, rgba(255,255,255,0.98) 55%, rgba(0,200,102,0.22) 100%)",
             WebkitBackgroundClip: "text",
             WebkitTextFillColor: "transparent",
             backgroundClip: "text",
-            textShadow: "0 0 80px rgba(0,255,102,0.3), 0 0 40px rgba(255,255,255,0.2)",
-            filter: "drop-shadow(0 8px 60px rgba(0,255,102,0.4))",
+            // Reduced glow: smaller radii and lower opacity
+            textShadow: "0 0 40px rgba(0,200,102,0.16), 0 0 20px rgba(255,255,255,0.12)",
+            filter: "drop-shadow(0 6px 30px rgba(0,200,102,0.18))",
             letterSpacing: "0.05em"
           }}
         >
